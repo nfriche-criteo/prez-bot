@@ -9,13 +9,14 @@ accept_multiple_in_week: false
 title: ":sparkles: WEEKLY PREZ :sparkles:"
 
 no_presenter_templates:
-  - "No presentation this week. \nAnd yet... we persevere. As our fearless leader :michael-k: would say: :accelerate: :fast-track: :stonks:"
-  - "No prez this week :elmo_shrug: \nSee you later alligators :crocodile: :finger-guns:"
-  - "No prez? I'm not sad, are you sad??? \n<https://www.youtube.com/watch?v=u1ZvPSpLxCg|Everything is totally fine> :windowlook: :peepo-depressed: :peepo-rain: :sad_cat_thumbs_up:"
-  - "No one is presenting this week! Enjoy your freedom while it lasts :evil-laugh:"
+  - "No presentation this week. \nAnd yet... we persevere. As our fearless leader :michael-k: would say: :accelerate: :fast-track: :stonks: \nEDIT: Or sell to Applovin, whatever's easier :elmo_shrug:"
+  # - "No prez this week :elmo_shrug: \nSee you later alligators :crocodile: :finger-guns:"
+  # - "No prez? I'm not sad, are you sad??? \n<https://www.youtube.com/watch?v=u1ZvPSpLxCg|Everything is totally fine> :windowlook: :peepo-depressed: :peepo-rain: :sad_cat_thumbs_up:"
+  # - "No one is presenting this week! Enjoy your freedom while it lasts :evil-laugh:"
 
 presenter_templates:
   # - "Hope you all had a fabulous weekend! :pepehappythumbsup: \n{presenter} is going to make it an even more fabulous week with their prez on {date} :slay_queen: :pepe-periodt:"
+  - "New year, same flawless bot :hairflip: \nIf anyone missed the fireworks, \n{presenter} is ready to kick off the new year with a prez on {date} :anim-fireworks::star-sparkle: :happy-2027:"
   # - "Well well well... if it isn't the best team PAX has ever seen... :peepo-gold-medal: \nSpecial info just for you cuties :peepo-cutie: : don't miss {presenter}'s presentation on {date} :kermit_excited:"
   # - "Howdy partners :pepe-cowboy: \nSaddle up, {presenter} is presenting on {date}! :turtle-yeehaw:"
   # - "Hola team! \n{presenter} is about to drop some knowledge bombs on everyone on {date} so get ready :peepo-snack: :yoyo_holding_bomb:"
@@ -35,11 +36,11 @@ presenter_templates:
   # - "Hear ye, hear ye! :scroll: \nBy decree of the PUMA kingdom :seigneur_manageur:, {presenter} shall present their wisdom before the court on {date} :knight: \nBring forth the commonfolk! :ew_peasants:"
   # - "No pain, no gain. Never skip ~leg~ prez day :anim-flex::gym-warm-up: \nGet those brain muscles warmed up because {presenter} is serving intellectual gains on {date} :siuuu::doge-strong:"
   # - "Once upon a time... :book::fairy::troll: \n{presenter} prepared a presentation for {date} :im_a_pretty_princess: \nAnd it was glorious. \nThe end. :fancy-peepo-happy:"
-  - "Cabin crew, prepare for presentation :peepo-plane: \n{presenter} will be taking off on {date}. \nPlease return your laptops to the upright position and secure your emotional baggage beneath the seat in front of you :seat::luggage:"
-  - "Just a quick reminder from HR (me, I’m HR now): :bossbaby: \nAttendance at {presenter}’s session on {date} is absolutely mandatory if you want to be cool :peepo-cool:"
-  - "Update your LinkedIn skills folks: \nAttended {presenter}’s talk on {date}’ counts as professional growth now :linkedin: :business-cat: :je-vois-que-j'ai-affaire-à-un-professionnel: "
+  # - "Cabin crew, prepare for presentation :peepo-plane: \n{presenter} will be taking off on {date}. \nPlease return your laptops to the upright position and secure your emotional baggage beneath the seat in front of you :seat::luggage:"
+  # - "Just a quick reminder from HR (me, I’m HR now): :bossbaby: \nAttendance at {presenter}’s session on {date} is absolutely mandatory if you want to be cool :peepo-cool:"
+  # - "Update your LinkedIn skills folks: \nAttended {presenter}’s talk on {date}’ counts as professional growth now :linkedin: :business-cat: :je-vois-que-j'ai-affaire-à-un-professionnel: "
   # - "The office tea today is SCALDING :drama-marmot: :hot-coffee: \nRumor has it {presenter} is serving hot content on {date}, please sip responsibly :kermit-drinks-tea:"
-  - "Bonjour mes génies préférés :peepo-french: \nClear your agendas, {presenter} is presenting on {date} and it’s gonna be très incroyable :paris-flag:"
+  # - "Bonjour mes génies préférés :peepo-french: \nClear your agendas, {presenter} is presenting on {date} and it’s gonna be très incroyable :paris-flag:"
   # - "This is your brain before {presenter}’s talk on {date}: :monkey-brain-homer: :peepo-dumb: \nThis is your brain after: :mindexpanding: :bigbrain: :peepo-smart: \nAny questions?"
   # - "Roses are red :anim-rose: \nViolets are blue :blueblob_jump: \nOn {date} :calendar: \n{presenter} is presenting for you :blob_cat_blush:"
 
